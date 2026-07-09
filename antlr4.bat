@@ -1,0 +1,1 @@
+java -cp C:\Users\tteod\OneDrive\Ambiente de Trabalho\uni\Programacao\compiladores\antlr-4.13.2-complete.jar;%CLASSPATH% org.antlr.v4.Tool %*
