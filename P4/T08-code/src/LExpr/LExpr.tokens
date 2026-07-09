@@ -1,0 +1,17 @@
+MULT=1
+ADD=2
+MINUS=3
+DIV=4
+LPAREN=5
+RPAREN=6
+POW=7
+INT=8
+DOUBLE=9
+WS=10
+'*'=1
+'+'=2
+'-'=3
+'/'=4
+'('=5
+')'=6
+'^'=7

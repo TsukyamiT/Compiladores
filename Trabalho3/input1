@@ -1,0 +1,200 @@
+funcao sqr( x: inteiro ): inteiro
+inicio
+	retorna x * x;
+fim
+
+funcao sqrsum( a: inteiro, b: inteiro ): inteiro
+inicio
+	s: inteiro;
+	s <- sqr(a + b);
+	retorna s;
+fim
+
+funcao principal()
+inicio
+	escreve sqrsum(3,2);
+fim
+
+//------------------------------------------------------------------------
+
+funcao sqrsum( a: inteiro, b: inteiro ): inteiro
+inicio
+    escreve a;
+    escreve b;
+	retorna a + b;
+fim
+
+funcao principal()
+inicio
+    x:inteiro;
+    y:inteiro;
+    x<-3;
+    y<-2;
+    escreve x;
+    escreve y;
+	escreve sqrsum(x,y);
+fim
+
+//------------------------------------------------------------------------
+
+funcao sqr( x: inteiro ): inteiro
+inicio
+    escreve x;
+    escreve x * x;
+	retorna x * x;
+fim
+
+funcao sqrsum( a: inteiro, b: inteiro ): inteiro
+inicio
+    escreve a;
+    escreve b;
+	s: inteiro;
+	s <- sqr(a + b);
+	escreve s;
+	retorna s;
+fim
+
+funcao principal()
+inicio
+    escreve "inicio";
+	escreve sqrsum(3,2);
+	escreve "done";
+fim
+
+//-------------------------------------------------------
+
+funcao t(x:inteiro, y:inteiro):inteiro
+inicio
+	escreve x;
+	escreve y;
+	retorna x * y;
+fim
+
+funcao principal()
+inicio
+	escreve t(3, 2);
+fim
+
+//------------------------- PROBLEMAS APARTIR DAQUI -----------------------------------
+
+funcao principal()
+inicio
+    escreve fact(3);
+fim
+
+funcao fact( n: inteiro ): inteiro
+inicio
+    se (n igual 0)
+        retorna 1;
+    retorna n * fact(n-1);
+fim
+
+//----------------------------------------------------------
+
+funcao sqr( x: real ): real
+inicio
+    retorna x * x;
+fim
+
+funcao sqrsum( a: real, b: real ): real
+inicio
+    s: real;
+    s <- a + b;
+    retorna sqr(s);
+fim
+
+funcao principal()
+inicio
+    escreve sqrsum(3,2);
+fim
+
+//--------------------------------------------------------
+
+funcao hello( s: string )
+inicio
+    s <- s + " SILVA";
+    escreve "hello(): " + s;
+fim
+
+funcao f( a: inteiro, b: inteiro ): real
+inicio
+    retorna a + b;
+fim
+
+funcao principal()
+inicio
+    s: string;
+    s <- "Maria";
+    hello(s);
+    escreve "principal(): " + s;
+    escreve f(4,5);
+fim
+
+//--------------------------------------------------------
+
+zzz: inteiro;
+
+funcao principallll()
+inicio
+n : inteiro;
+n : booleano;
+n <- fun(1,2,3);
+fun(1,2);
+hello("Maria");
+hello(5);
+n <- hello("Maria");
+n <- hello("Maria") + 44;
+fun <- 8;
+n <- misterio(n);
+fim
+
+funcao hello( s: string )
+inicio
+escreve "Hello " + s;
+fim
+
+funcao zzz( x: inteiro ): real
+inicio
+retorna x + 1;
+fim
+
+funcao hello()
+inicio
+escreve "Hello";
+fim
+
+funcao fun( x: inteiro, y: inteiro ): inteiro
+inicio
+b: booleano;
+b <- hello;
+retorna x + y;
+fim
+
+//---------------------------------------------------
+
+funcao principal()
+inicio
+   aa, bb: inteiro;
+   aa <- 1;
+   inicio
+      cc: inteiro;
+      cc <- 2;
+      inicio
+         dd, ee: inteiro;
+         dd <- 3;
+         inicio
+            ff: inteiro;
+            ff <- 4;
+         fim
+         ee <- 5;
+      fim
+   fim
+   bb <- 6;
+   inicio
+      gg: inteiro;
+      gg <- 7;
+      escreve gg;
+   fim
+fim
+
+stat.getChild(0).getText().contains("retorna") /*instanceof TugaParser.RetornaContext*/
